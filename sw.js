@@ -1,5 +1,5 @@
-// Live Humans — Prompt Studio V1.2.1. Bump VERSION for every release.
-const VERSION = '1.2.1';
+// Live Humans — Prompt Studio V1.3. Bump VERSION for every release.
+const VERSION = '1.3';
 const PREFIX = 'live-humans-prompt-studio:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
 const BASE = new URL(self.registration.scope);

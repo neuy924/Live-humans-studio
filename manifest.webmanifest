@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Live Humans \u2014 Prompt Studio",
   "short_name": "Live Humans",
-  "description": "Cinematic adaptation and photographer-inspired photo editing prompt studio.",
+  "description": "Cinema, photo and interactive camera geometry prompt studio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
