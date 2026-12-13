@@ -1,0 +1,322 @@
+[
+  [
+    "avedon",
+    "Richard Avedon",
+    "Portrait & studio",
+    "Crisp monochrome with clear whites and expressive midtones",
+    "Even, revealing studio light with restrained shadow",
+    "Direct, spare portrait framing; white studio background only if restaging is allowed",
+    "Fine detail and visible skin texture",
+    "Frank, unsentimental presence",
+    [
+      "#f0efea",
+      "#b8b8b5",
+      "#515154",
+      "#17171a"
+    ]
+  ],
+  [
+    "penn",
+    "Irving Penn",
+    "Portrait & studio",
+    "Subtle monochrome or restrained neutral tones",
+    "Soft directional studio light with sculpted gradients",
+    "Spare, deliberate portrait geometry; neutral studio setting if authorised",
+    "Fine-grained tactile print quality",
+    "Quiet, formal introspection",
+    [
+      "#e8e2d5",
+      "#b4a99b",
+      "#70675e",
+      "#292827"
+    ]
+  ],
+  [
+    "mapplethorpe",
+    "Robert Mapplethorpe",
+    "Portrait & studio",
+    "Refined black and white, luminous highlights, deep blacks and carefully graduated midtones",
+    "Controlled directional studio illumination, sculptural contours and precise shadow separation",
+    "Classical formal geometry, restrained negative space and deliberate subject placement within authorised scope",
+    "Fine gelatin-silver-inspired tonality with tactile detail and controlled contrast",
+    "Formal, sculptural, quietly intense; no automatic change to wardrobe or anatomy",
+    [
+      "#eeeae4",
+      "#b1ada9",
+      "#64615f",
+      "#19191b"
+    ]
+  ],
+  [
+    "karsh",
+    "Yousuf Karsh",
+    "Portrait & studio",
+    "Rich monochrome tonality, luminous faces and deep shadows",
+    "Sculptural directional key light with carefully controlled separation",
+    "Dignified portrait framing, deliberate negative space",
+    "Detailed, restrained fine-art print texture",
+    "Gravitas and intimate character study",
+    [
+      "#e8dacc",
+      "#a59a8f",
+      "#5b5652",
+      "#19191c"
+    ]
+  ],
+  [
+    "hurrell",
+    "George Hurrell",
+    "Portrait & studio",
+    "Luminous highlights and deep glossy monochrome shadows",
+    "Hard theatrical key light, sculpted facial shadows and controlled rim light",
+    "Classic close portrait or three-quarter framing",
+    "Soft highlight glow without smoothing distinctive features",
+    "Old Hollywood glamour, without idealising anatomy",
+    [
+      "#f2eee5",
+      "#bfb7ae",
+      "#625b59",
+      "#15151a"
+    ]
+  ],
+  [
+    "leibovitz",
+    "Annie Leibovitz",
+    "Editorial & fashion",
+    "Rich, restrained editorial colours and deliberate tonal separation",
+    "Soft shaped key light, compatible ambient fill",
+    "Environmental portrait framing with meaningful surroundings; staging only if authorised",
+    "Natural editorial detail and restrained finish",
+    "Intimate yet polished narrative portrait",
+    [
+      "#d8c8a9",
+      "#9e816f",
+      "#56606a",
+      "#303037"
+    ]
+  ],
+  [
+    "lindbergh",
+    "Peter Lindbergh",
+    "Editorial & fashion",
+    "Expressive monochrome, restrained contrast and natural skin tones",
+    "Soft daylight or broad directional light",
+    "Unforced fashion portrait framing; minimal distraction",
+    "Organic grain, visible skin and natural hair",
+    "Unpolished human presence and understated fashion",
+    [
+      "#e7e5df",
+      "#a9a9a6",
+      "#6a6967",
+      "#252525"
+    ]
+  ],
+  [
+    "platon",
+    "Platon",
+    "Portrait & studio",
+    "Bold clean tonal separation, often monochrome",
+    "Direct, close studio light with strong facial definition",
+    "Intimate tight crop, eyes central; preserve existing perspective unless restaging",
+    "Crisp natural detail without changing features",
+    "Directness and psychological immediacy",
+    [
+      "#eeeeeb",
+      "#b5b4b1",
+      "#656463",
+      "#1c1c1c"
+    ]
+  ],
+  [
+    "leiter",
+    "Saul Leiter",
+    "Street & colour",
+    "Muted yet expressive reds, greens and warm-cool colour interplay",
+    "Soft existing city light, diffuse illumination and subdued highlights",
+    "Layered framing using existing windows, reflections or foreground elements; never invent them outside restaging",
+    "Gentle analogue softness and fine grain",
+    "Quiet urban lyricism",
+    [
+      "#9c392f",
+      "#b58a54",
+      "#536458",
+      "#38444e"
+    ]
+  ],
+  [
+    "eggleston",
+    "William Eggleston",
+    "Street & colour",
+    "Rich everyday colours with selective saturation and coherent local colour",
+    "Ordinary available daylight or existing practical light",
+    "Unpretentious snapshot framing, attention to everyday details already present",
+    "Subtle colour-film texture",
+    "Everyday strangeness, understated observation",
+    [
+      "#b44b37",
+      "#dbb451",
+      "#6b8260",
+      "#51677a"
+    ]
+  ],
+  [
+    "shore",
+    "Stephen Shore",
+    "Street & colour",
+    "Clear, balanced daylight colours and restrained contrast",
+    "Even natural daylight and realistic shadows",
+    "Ordered environmental framing, readable mundane details",
+    "Clean colour-film detail",
+    "Matter-of-fact everyday observation",
+    [
+      "#d3c7a6",
+      "#8c9a9b",
+      "#a66c52",
+      "#667052"
+    ]
+  ],
+  [
+    "meyerowitz",
+    "Joel Meyerowitz",
+    "Street & colour",
+    "Luminous, nuanced colour, gentle warm-cool separation",
+    "Available light with delicate shadow colour",
+    "Layered environmental framing, openness and spatial clarity",
+    "Fine natural photographic texture",
+    "Attentive, spontaneous everyday beauty",
+    [
+      "#d4b68e",
+      "#899eaf",
+      "#b77f70",
+      "#54665c"
+    ]
+  ],
+  [
+    "moriyama",
+    "Daido Moriyama",
+    "Street & colour",
+    "High-contrast black and white, deep blacks and bright highlights",
+    "Raw existing street light; directional contrast if relighting is permitted",
+    "Tight, oblique or fragmentary crops only within allowed framing",
+    "Coarse organic grain, tactile contrast without destroying identity",
+    "Raw urban immediacy",
+    [
+      "#f2f1e9",
+      "#acaaa0",
+      "#4b4b49",
+      "#111111"
+    ]
+  ],
+  [
+    "tomatsu",
+    "Shōmei Tōmatsu",
+    "Street & colour",
+    "Rich, occasionally high-contrast monochrome or restrained documentary colour suited to the source",
+    "Expressive existing or motivated directional light, deep shadows and luminous details",
+    "Asymmetric, fragmentary framing that draws attention to existing objects, surfaces and symbolic details",
+    "Tactile photographic grain and tonal depth; retain legibility of important details",
+    "Observational, ambiguous and quietly unsettling; do not invent historical events or damage",
+    [
+      "#e8e1d3",
+      "#a6a39b",
+      "#5b5953",
+      "#202224"
+    ]
+  ],
+  [
+    "fanho",
+    "Fan Ho",
+    "Street & colour",
+    "Tonal monochrome with deep shadows and luminous highlights",
+    "Directional backlight and atmospheric contrast if scene supports it",
+    "Geometric framing, negative space and existing architectural lines",
+    "Fine analogue texture, restrained glow",
+    "Poetic solitude and visual order",
+    [
+      "#eee4c9",
+      "#ad9f89",
+      "#62605b",
+      "#1d1e20"
+    ]
+  ],
+  [
+    "kawauchi",
+    "Rinko Kawauchi",
+    "Lyrical & documentary",
+    "Airy low-contrast pastels, luminous whites and delicate colour",
+    "Soft natural light and gentle highlights",
+    "Intimate, quiet framing of existing everyday details",
+    "Fine grain and subtle optical softness",
+    "Tender, contemplative everyday wonder",
+    [
+      "#e9dfd0",
+      "#bfd0cb",
+      "#d2b5b4",
+      "#a6b0bd"
+    ]
+  ],
+  [
+    "goldin",
+    "Nan Goldin",
+    "Lyrical & documentary",
+    "Rich, imperfect snapshot colour; warm interior casts and saturated accents without homogenising skin tones",
+    "Direct snapshot flash where compatible or mixed available indoor light, with plausible falloff",
+    "Informal, diary-like framing retaining actual relationships and surroundings",
+    "Organic 35mm colour-slide grain, modest optical softness and unretouched detail",
+    "Personal, candid, vulnerable and emotionally immediate; preserve actual expression and scene",
+    [
+      "#d6a27d",
+      "#aa524c",
+      "#606c57",
+      "#302c36"
+    ]
+  ],
+  [
+    "cartier",
+    "Henri Cartier-Bresson",
+    "Lyrical & documentary",
+    "Balanced black and white, full midtone range",
+    "Existing available light with natural shadows",
+    "Geometric relationships and decisive-moment framing, without altering the captured moment",
+    "Fine documentary grain",
+    "Observational humanism",
+    [
+      "#e5e3d9",
+      "#b4b2a7",
+      "#77766c",
+      "#2b2c2a"
+    ]
+  ],
+  [
+    "crewdson",
+    "Gregory Crewdson",
+    "Staged & cinematic",
+    "Controlled cool-warm tonal contrasts, muted cinematic colour",
+    "Meticulously motivated pools of light, practicals and subtle atmospheric separation",
+    "Tableau-like environmental staging only if editorial reimagination is selected",
+    "Detailed, controlled photographic finish",
+    "Uncanny, quiet suburban drama",
+    [
+      "#b2b7ae",
+      "#687c88",
+      "#c59863",
+      "#333e49"
+    ]
+  ],
+  [
+    "adams",
+    "Ansel Adams",
+    "Landscape & architecture",
+    "Expanded monochrome tonal range, nuanced shadow and highlight detail",
+    "Natural landscape light, controlled local contrast",
+    "Strong landscape geometry and depth, using existing features",
+    "Fine detailed black-and-white print quality",
+    "Majestic, contemplative clarity",
+    [
+      "#f1f0e9",
+      "#adada7",
+      "#676963",
+      "#232825"
+    ]
+  ]
+]
