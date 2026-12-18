@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Live Humans \u2014 Prompt Studio",
   "short_name": "Live Humans",
-  "description": "Cinema, photo and interactive camera geometry prompt studio.",
+  "description": "Cinema, photo, camera, scene blocking and lighting prompt studio.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

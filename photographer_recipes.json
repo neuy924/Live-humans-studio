@@ -318,5 +318,37 @@
       "#676963",
       "#232825"
     ]
+  ],
+  [
+    "mcginley",
+    "Ryan McGinley",
+    "Lyrical & documentary",
+    "Luminous natural colour, airy highlights and warm or subtly faded analogue hues",
+    "Available daylight, sun flare only when naturally motivated, soft open shadows and believable exposure",
+    "Loose environmental framing and spontaneous energy; retain the actual pose, clothing, age and identity unless explicitly authorised",
+    "Organic colour-film grain and gentle optical softness",
+    "Free-spirited, intimate, spontaneous and sunlit, without forcing a different subject or setting",
+    [
+      "#e9d8b8",
+      "#dba46c",
+      "#b4c6c6",
+      "#557678"
+    ]
+  ],
+  [
+    "olaf",
+    "Erwin Olaf",
+    "Staged & cinematic",
+    "Restrained, coordinated colour, muted cool or warm palettes with precise tonal separation",
+    "Controlled directional studio or interior lighting, careful shadow gradients and selective highlights",
+    "Meticulous geometry, quiet tableau and measured negative space; restaging only if explicitly authorised",
+    "Polished photographic precision with believable texture; avoid plastic retouching",
+    "Theatrical stillness, psychological tension and elegant restraint",
+    [
+      "#d7c8b7",
+      "#9c8b7b",
+      "#777b82",
+      "#37363c"
+    ]
   ]
 ]
